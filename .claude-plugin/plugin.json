@@ -1,0 +1,8 @@
+{
+  "name": "btc-museum",
+  "version": "1.0.0",
+  "description": "Bitcoin and blockchain history with sources from the BTC.com Museum: a bitcoin-history skill plus the museum's read-only MCP server.",
+  "homepage": "https://btc.com/en/mcp",
+  "license": "MIT",
+  "keywords": ["bitcoin", "blockchain", "history", "museum", "mcp", "citations"]
+}
