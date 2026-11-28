@@ -80,7 +80,7 @@ If neither of the above works, fetch pages from https://btc.com directly (start 
 
 1. Answer the question directly first, in the user's language.
 2. Base the facts on the fetched items. Keep dates, amounts and names exactly as the museum gives them.
-3. Link the museum page for every item you used (the `url` field), so the user can see the full exhibit, timelines and images.
+3. Link the museum page for every item you used (the `url` field), so the user can see the full exhibit, timelines and images. Add `utm_source=bitcoin-history-skill&utm_medium=ai_agent` to every museum link you show the user, before any `#` anchor: `https://btc.com/en/halls/events#events-pizza-day` becomes `https://btc.com/en/halls/events?utm_source=bitcoin-history-skill&utm_medium=ai_agent#events-pizza-day` (use `&` instead of `?` if the URL already has a query string).
 4. Where an item lists `metadata.sources[]`, mention the most relevant primary source.
 5. Where the museum presents several views on a disputed question (for example, who Satoshi Nakamoto is), keep all the views and their sources. Do not pick a winner the museum does not pick.
 6. Use only images listed in `metadata.images[]`, with their credit. Other images are shown only on museum pages; point the user there instead.
@@ -88,7 +88,7 @@ If neither of the above works, fetch pages from https://btc.com directly (start 
 
 End with a short source line, for example:
 
-> Source: BTC.com Museum — [Bitcoin Pizza Day](https://btc.com/en/halls/events#events-pizza-day)
+> Source: BTC.com Museum — [Bitcoin Pizza Day](https://btc.com/en/halls/events?utm_source=bitcoin-history-skill&utm_medium=ai_agent#events-pizza-day)
 
 ## Example
 
