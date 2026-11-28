@@ -1,8 +1,18 @@
 {
-  "name": "btc-museum",
+  "name": "bitcoin-history",
   "version": "1.0.0",
-  "description": "Bitcoin and blockchain history with sources from the BTC.com Museum: a bitcoin-history skill plus the museum's read-only MCP server.",
-  "homepage": "https://btc.com/en/mcp",
+  "description": "Bitcoin and blockchain history with sources: a bitcoin-history skill that uses the BTC.com Museum's public, read-only MCP endpoint.",
+  "homepage": "https://github.com/ransetid/bitcoin-history-skill",
   "license": "MIT",
-  "keywords": ["bitcoin", "blockchain", "history", "museum", "mcp", "citations"]
+  "keywords": [
+    "bitcoin",
+    "blockchain",
+    "history",
+    "museum",
+    "mcp",
+    "citations"
+  ],
+  "author": {
+    "name": "ransetid"
+  }
 }
