@@ -1,0 +1,11 @@
+{
+  "name": "btc-museum",
+  "owner": { "name": "BTC.com Museum", "email": "editorialoffice@btc.com" },
+  "plugins": [
+    {
+      "name": "btc-museum",
+      "source": "./",
+      "description": "Bitcoin and blockchain history with sources from the BTC.com Museum (skill + read-only MCP server)."
+    }
+  ]
+}
