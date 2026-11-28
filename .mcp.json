@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "btc-museum": {
+      "type": "http",
+      "url": "https://btc.com/api/mcp"
+    }
+  }
+}
