@@ -1,11 +1,13 @@
 {
-  "name": "btc-museum",
-  "owner": { "name": "BTC.com Museum", "email": "editorialoffice@btc.com" },
+  "name": "bitcoin-history",
+  "owner": {
+    "name": "ransetid"
+  },
   "plugins": [
     {
-      "name": "btc-museum",
+      "name": "bitcoin-history",
       "source": "./",
-      "description": "Bitcoin and blockchain history with sources from the BTC.com Museum (skill + read-only MCP server)."
+      "description": "Bitcoin and blockchain history with sources from the BTC.com Museum's public MCP endpoint (skill + MCP server)."
     }
   ]
 }
