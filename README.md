@@ -1,11 +1,11 @@
-# BTC.com Museum skills
+# bitcoin-history skill
 
 Give your AI assistant Bitcoin and blockchain history with sources.
 
-The [BTC.com Museum](https://btc.com) is a free online museum of Bitcoin and blockchain history: exhibition halls, a library of primary sources, a glossary, an FAQ and a guided reading of the whitepaper. This repository packages it for AI agents:
+This skill grounds answers in the [BTC.com Museum](https://btc.com), a free online museum of Bitcoin and blockchain history with exhibition halls, a library of primary sources, a glossary, an FAQ and a guided reading of the whitepaper. The museum publishes a free, read-only MCP endpoint; this repository packages a skill around it:
 
 - **`bitcoin-history` skill**: tells your agent to look up history questions in the museum, fetch the full item, and answer with the museum page link and primary sources.
-- **Read-only MCP server** at `https://btc.com/api/mcp` (Streamable HTTP, no sign-in, no API key), with `search` and `fetch` tools.
+- **The museum's public MCP endpoint** at `https://btc.com/api/mcp` (Streamable HTTP, no sign-in, no API key), with `search` and `fetch` tools.
 
 The skill works even without the MCP server: agents that can run shell commands call the endpoint directly, and others read the website.
 
@@ -14,14 +14,14 @@ The skill works even without the MCP server: agents that can run shell commands 
 **Any agent (Claude Code, Codex, Cursor, OpenCode and others), via the skills CLI**
 
 ```bash
-npx skills add ransetid/btc-museum-skills
+npx skills add ransetid/bitcoin-history-skill
 ```
 
 **Claude Code plugin (skill + MCP server together)**
 
 ```
-/plugin marketplace add ransetid/btc-museum-skills
-/plugin install btc-museum@btc-museum
+/plugin marketplace add ransetid/bitcoin-history-skill
+/plugin install bitcoin-history@bitcoin-history
 ```
 
 **Claude.ai / Claude desktop**
@@ -49,8 +49,8 @@ No live prices, price predictions or investment advice. The museum covers histor
 
 ## Feedback
 
-Corrections and suggestions: editorialoffice@btc.com
+Issues and pull requests for the skill are welcome here. For errors in museum content, use the contact details on https://btc.com.
 
 ## License
 
-The skill files in this repository are MIT-licensed. Museum content is subject to the terms at https://btc.com.
+The skill files in this repository are MIT-licensed. Museum content belongs to the BTC.com Museum and is subject to the terms at https://btc.com.
