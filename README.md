@@ -1,23 +1,28 @@
-# bitcoin-history skill
+# Bitcoin history skills
 
 Give your AI assistant Bitcoin and blockchain history with sources.
 
-This skill grounds answers in the [BTC.com Museum](https://btc.com/?utm_source=github&utm_medium=referral), a free online museum of Bitcoin and blockchain history with exhibition halls, a library of primary sources, a glossary, an FAQ and a guided reading of the whitepaper. The museum publishes a free, read-only MCP endpoint; this repository packages a skill around it:
+These skills ground answers in the [BTC.com Museum](https://btc.com/?utm_source=github&utm_medium=referral), a free online museum of Bitcoin and blockchain history with exhibition halls, a library of primary sources, a glossary, an FAQ and a guided reading of the whitepaper. The museum publishes a free, read-only MCP endpoint at `https://btc.com/api/mcp` (Streamable HTTP, no sign-in, no API key) with `search` and `fetch` tools; this repository packages four skills around it:
 
-- **`bitcoin-history` skill**: tells your agent to look up history questions in the museum, fetch the full item, and answer with the museum page link and primary sources.
-- **The museum's public MCP endpoint** at `https://btc.com/api/mcp` (Streamable HTTP, no sign-in, no API key), with `search` and `fetch` tools.
+| Skill | Use it for |
+|---|---|
+| `bitcoin-history` | Questions about Bitcoin and blockchain history: events, people, forks, hacks, halvings |
+| `bitcoin-whitepaper` | Explaining the Bitcoin whitepaper section by section |
+| `crypto-history-fact-check` | Checking dates, amounts and names about crypto history in a draft or answer |
+| `bitcoin-glossary` | Plain-language definitions of Bitcoin terms |
 
-The skill works even without the MCP server: agents that can run shell commands call the endpoint directly, and others read the website.
+Each one looks things up in the museum, fetches the full item, and answers with the museum page link and primary sources. They work even without the MCP server: agents that can run shell commands call the endpoint directly, and others read the website.
 
 ## Install
 
 **Any agent (Claude Code, Codex, Cursor, OpenCode and others), via the skills CLI**
 
 ```bash
-npx skills add ransetid/bitcoin-history-skill
+npx skills add ransetid/bitcoin-history-skill            # all four
+npx skills add ransetid/bitcoin-history-skill --skill bitcoin-glossary   # just one
 ```
 
-**Claude Code plugin (skill + MCP server together)**
+**Claude Code plugin (skills + MCP server together)**
 
 ```
 /plugin marketplace add ransetid/bitcoin-history-skill
@@ -39,17 +44,17 @@ Setup for other clients: [btc.com/en/mcp](https://btc.com/en/mcp?utm_source=gith
 ## Try it
 
 - When was Bitcoin Pizza Day, and what did the 10,000 BTC buy?
-- Why did Bitcoin split by accident in 2013?
-- Was Hal Finney Satoshi Nakamoto?
-- Why did Mt. Gox collapse?
+- Explain section 6 of the Bitcoin whitepaper.
+- Fact-check: "Mt. Gox collapsed in 2016."
+- What is proof-of-work?
 
-## What it does not do
+## What they do not do
 
 No live prices, price predictions or investment advice. The museum covers history only.
 
 ## Feedback
 
-Issues and pull requests for the skill are welcome here. For errors in museum content, use the contact details on [btc.com](https://btc.com/?utm_source=github&utm_medium=referral).
+Issues and pull requests for the skills are welcome here. For errors in museum content, use the contact details on [btc.com](https://btc.com/?utm_source=github&utm_medium=referral).
 
 ## License
 
