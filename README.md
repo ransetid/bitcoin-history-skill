@@ -31,7 +31,7 @@ npx skills add ransetid/bitcoin-history-skill --skill bitcoin-glossary   # just 
 
 **Claude.ai / Claude desktop**
 
-Download `bitcoin-history.zip` from the Releases page and upload it under Customize → Skills. To add the MCP server: Settings → Connectors → Add custom connector → `https://btc.com/api/mcp`.
+Download the zip for each skill you want (`bitcoin-history.zip`, `bitcoin-whitepaper.zip`, `crypto-history-fact-check.zip`, `bitcoin-glossary.zip`) from the [Releases page](https://github.com/ransetid/bitcoin-history-skill/releases/latest) and upload it under Customize → Skills. To add the MCP server: Settings → Connectors → Add custom connector → `https://btc.com/api/mcp`.
 
 **MCP only**
 
